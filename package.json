@@ -1,0 +1,13 @@
+{
+  "name": "forma-mcp-standalone",
+  "version": "1.26.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone self-hosted MCP server for Forma Studio (zero dependencies, no Supabase/Cloudflare required)",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
